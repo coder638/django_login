@@ -1,0 +1,14 @@
+{% extends 'accounts/base.html' %}
+{% block title %}Member Dashboard{% endblock %}
+{% block content %}
+<div style="display: flex; justify-content: space-between; align-items: center;">
+<h2>Member Dashboard</h2>
+<a href="{% url 'logout' %}" style="color: #e74c3c; text-decoration: none;">Logout</a>
+</div>
+<p>Welcome, {{ user.username }}! You are logged in as a member.</p>
+<div style="margin-top: 30px;">
+</li>
+</ul>
+</div>
+{% endblock %}
+
